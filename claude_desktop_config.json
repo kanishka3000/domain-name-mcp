@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "domain-checker": {
+      "command": "node",
+      "args": [
+        "/Users/kanishka.weerasekara/Work/domain-checker-mcp/dist/index.js"
+      ],
+      "env": {
+        "WHOISJSON_API_KEY": "908a7e27454c8ac64d60a55db3017dfb8babe727a4a7cc35e520ebf7c6dddb79"
+      }
+    }
+  }
+}
